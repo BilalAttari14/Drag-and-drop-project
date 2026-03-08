@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    background: url("neon.gif");
+    justify-content: center;
+    align-items: center;
+}
+.left , .right{
+    height: 400px;
+    width: 300px;
+    color: #000;
+    border: 2px dotted #fff;
+    margin: 20px;
+
+}
+.list{
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    margin: 40px;
+    cursor: pointer;
+}
